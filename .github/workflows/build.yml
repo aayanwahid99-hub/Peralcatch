@@ -86,7 +86,7 @@ jobs:
 
             private KeyMapping key(String name, int code, KeyMapping.Category cat) {
               return KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                  "key.pearlcatch." + name, InputConstants.Type.KEYSYM, code, cat));
+                  "key.pearlcatch." + name, code, cat));
             }
 
             private void tick(Minecraft mc) {
